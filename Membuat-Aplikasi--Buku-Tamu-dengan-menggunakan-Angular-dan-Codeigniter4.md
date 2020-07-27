@@ -311,5 +311,6 @@ maka terlihat berhasil
 28.Maka hasilnya akan terlihat seperti ini:
 
 
-<img width="960" alt="tamu2" src="https://user-images.githubusercontent.com/62320636/88563509-41ef6c80-d05c-11ea-8fbb-fe580b9673ef.PNG">
+<img width="960" alt="dsadasdadadasdadadadadasdasdas" src="https://user-images.githubusercontent.com/62320636/88564989-2a18e800-d05e-11ea-8103-b6ae68c6c50b.PNG">
+
 
